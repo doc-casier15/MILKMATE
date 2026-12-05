@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MilkMate</string>
+    <string name="channel_payment_reminder">Payment Reminders</string>
+    <string name="channel_payment_reminder_desc">Reminders for pending milk payments</string>
+    <string name="channel_missed_entry">Missed Entry Reminders</string>
+    <string name="channel_missed_entry_desc">Reminders to record daily milk entries</string>
+</resources>

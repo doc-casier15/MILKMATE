@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base theme. Compose drives all in-app styling; this theme only governs the
+         window background and system bars during cold start. -->
+    <style name="Theme.MilkMate" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/mm_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+</resources>
